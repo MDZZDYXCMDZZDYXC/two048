@@ -8,7 +8,7 @@ crate-type = ["cdylib"]
 
 [dependencies]
 # This is the api crate that makes creating plugins easier, and has wit definitions
-pumpkin-plugin-api = "0.2.0+26.3-26.51"
+pumpkin-plugin-api = { version = "0.2.2+26.3-26.60", git = "https://github.com/Pumpkin-MC/Pumpkin", rev = "c48fa2510c7f22aa146d1e6c9caf062800099fdd" }
 tracing = "0.1"
 
 [profile.release]
